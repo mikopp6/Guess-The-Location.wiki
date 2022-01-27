@@ -60,7 +60,13 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: 
+
+The Guess-The-Location (GTS)-API offers the resources needed to play and administer everything related to game(s) of GTS. The GTS is used with client software, which can be for example a web browser in a desktop or mobile environment. 
+
+In a game of GTS the player gets shown a picture of a random location, and they have a set time to figure out where that location is. The player gets more points the closer their guess is to the correct location. There are different possible game modes, but primarily the game asks for 5 different locations and then displays the total score, and gives the option of saving the score to a public high score table.
+
+The resources needed in games, i.e., images and location data are manually provided by game administrators, and uploaded through an external admin portal of the API. This portal also enables other game-management related things, like high-score management. 
 
 ---
 
@@ -89,7 +95,14 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: 
+
+Client: The API returns to the home page this weeks leaderboard and All-time Leaderboard. The player can start a new game from the home page. When a player starts a new game, the API returns an image to the player the location of which the player is trying to guess. After 10 seconds (by default), a pop-up window will open for the player with an input field for the players guess. The player writes a guess in the input field, which sends it to the API. The API then returns information on whether the guess went correctly. By default, the user will have five different pictures to guess. At the end of the game, the user will be asked if they want to submit their score to a public leaderboard. If yes, they are asked for a three-character nickname, which will be sent to the API. Finally, the API returns the final result and ranking in the All-Time leaderboard.
+
+Admin: The administrator logs in with his username and password to the portal. The API returns all game questions (locations and their images) to the administrators home page. The administrator can edit the questions by opening the question on a new page in the list. The modified information for the question is sent to the API. New questions can also be created from the admin homepage. When creating a new question, the administrator provides a picture of the location and the correct answer. When the administrator saves the question, the information is sent to the API. The administrator also has the option of inspecting played games through the leaderboard. This enables the admin to remove unwanted scores from the leaderboard. General statistics of played games is also available through the portal, containing basic statistics like average performance of players, image difficulty etc. 
+
+<img src="uploads/Concepts_diagram.png"></img>
+
 
 ---
 
@@ -107,7 +120,13 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+
+Client 1. Game client. The game client is the main way to use/play GTS. The client is accessed through a website with a modern browser, either in a desktop or mobile environment. The game client communicates with the API throughout the game; first by establishing a game, receiving pictures from the API, sending the players guess to the API, and so forth, until the the game is finished. At the end the user has the option of sending their score to the API, to be displayed in the front page of the client website.
+
+Client 2. Admin portal. The admin portals main usage is allowing the uploading of location images and location data. Removing and updating location images and data is also possible. The portal also allows administrators to inspect played games and submitted high scores, if they suspect something. General statistics are also available.
+
+Client 3. Spectator client. This client is a possible future add-on to the game client, enabling a user to spectate ongoing games. The spectator client receives real time information from the API.
 
 
 
@@ -129,7 +148,20 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: 
+
+### [Google Places API](https://mapsplatform.google.com/pricing/#places)
+
+The Google Places API a (CRUD) REST api that provides lots of different resources for fetching information about geographical places. It has functionalities for searching for places, fetching details about particular places, fetching photos of places and for assisting with autocompletion when searching for places.
+
+The api can be classified as CRUD REST, because:
+
+- There are identifiable resources:
+https://maps.googleapis.com/maps/api/place/details/json?place_id=ChIJN1t_tDeuEmsRUsoyG83frY4&fields=name%2Crating%2Cformatted_phone_number&key=YOUR_API_KEY'
+- It returns the state of the resource at the moment
+
+### [Uber](https://www.uber.com/) 
+Uber is one example of an app that uses Google Places API under the hood ([source](https://www.uptech.team/blog/mapbox-vs-google-maps-vs-openstreetmap)).
 
 ---
 
@@ -137,8 +169,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+| Ch 1 | Miko | 3.5 h | 
+| Ch 1 | Santeri | 3.5 h | 
+| Ch 1 | Juho | 3.5 h | 
 |||| 
