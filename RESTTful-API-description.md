@@ -62,9 +62,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: 
 
-The Guess-The-Location (GTS)-API offers the resources needed to play and administer everything related to game(s) of GTS. The GTS is used with client software, which can be for example a web browser in a desktop or mobile environment. 
+The Guess-The-Location (GTL)-API offers the resources needed to play and administer everything related to game(s) of GTL. The GTL is used with client software, which can be for example a web browser in a desktop or mobile environment. 
 
-In a game of GTS the player gets shown a picture of a random location, and they have a set time to figure out where that location is. The player gets more points the closer their guess is to the correct location. There are different possible game modes, but primarily the game asks for 5 different locations and then displays the total score, and gives the option of saving the score to a public high score table.
+In a game of GTL the player gets shown a picture of a random location, and they have a set time to figure out where that location is. The player gets more points the closer their guess is to the correct location. There are different possible game modes, but primarily the game asks for 5 different locations and then displays the total score, and gives the option of saving the score to a public high score table.
 
 The resources needed in games, i.e., images and location data are manually provided by game administrators, and uploaded through an external admin portal of the API. This portal also enables other game-management related things, like high-score management. 
 
@@ -122,7 +122,7 @@ Describe at least two clients or services that could use your Web API. You must 
 
 :pencil2: 
 
-Client 1. Game client. The game client is the main way to use/play GTS. The client is accessed through a website with a modern browser, either in a desktop or mobile environment. The game client communicates with the API throughout the game; first by establishing a game, receiving pictures from the API, sending the players guess to the API, and so forth, until the the game is finished. At the end the user has the option of sending their score to the API, to be displayed in the front page of the client website.
+Client 1. Game client. The game client is the main way to use/play GTL. The client is accessed through a website with a modern browser, either in a desktop or mobile environment. The game client communicates with the API throughout the game; first by establishing a game, receiving pictures from the API, sending the players guess to the API, and so forth, until the the game is finished. At the end the user has the option of sending their score to the API, to be displayed in the front page of the client website.
 
 Client 2. Admin portal. The admin portals main usage is allowing the uploading of location images and location data. Removing and updating location images and data is also possible. The portal also allows administrators to inspect played games and submitted high scores, if they suspect something. General statistics are also available.
 
