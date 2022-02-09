@@ -77,16 +77,36 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+**PlayedGame**
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+Represents a single played game that user want to submit.  
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |
+|id|serial int|1 to 2147483647|Unique game identifier|Unique (Primary key)|
+|playerName|string|chr(3)|Player name|Not null|
+|score|integer|0 to 2147483647|The score of the game|Not null|
+|timeStamp|timestamp||Both date and time (no time zone)|Not null| 
+|gameType|small int|0 to +32767|The type of the game. (for future use)|| 
+
+**Location**
+
+Represents location saved by adminstrators.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | 
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |
+|id|serial int|1 to 2147483647|Unique location identifie (Primary key)|Unique|
+|imagePath|string|varchr(64)|Image path|Not null|
+|countryName|string|varchr(64)|The name of the country|Not null| 
+|townName|string|varchr(64)|The name of the town|Not null| 
+
+**User** 
+
+Represents user, containing necessary credentials.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** |
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |
+|id|serial int|1 to 2147483647|Unique user id (Primary key)|Unique|
+|email|string|varchr(64)|Email of the user|Not null|
+|password|string|varchr(64)|Username password (SHA-256)|Not null|
 
 ---
 
