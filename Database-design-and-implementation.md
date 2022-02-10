@@ -84,10 +84,10 @@ Represents a single played game that user want to submit.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |
 |id|serial int|1 to 2147483647|Unique game identifier|Unique (Primary key)|
-|playerName|string|chr(3)|Player name|Not null|
+|player_name|string|chr(3)|Player name|Not null|
 |score|integer|0 to 2147483647|The score of the game|Not null|
-|timeStamp|timestamp||Both date and time (no time zone)|Not null| 
-|gameType|small int|0 to +32767|The type of the game. (for future use)|| 
+|timestamp|timestamp||Both date and time (no time zone)|Not null| 
+|game_type|small int|0 to +32767|The type of the game. (for future use)|| 
 
 **Location**
 
@@ -95,11 +95,11 @@ Represents location saved by adminstrators.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | 
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |
 |id|serial int|1 to 2147483647|Unique location identifie (Primary key)|Unique|
-|imagePath|string|varchr(64)|Image path|Not null|
-|countryName|string|varchr(64)|The name of the country|Not null| 
-|townName|string|varchr(64)|The name of the town|Not null| 
+|image_path|string|varchr(64)|Image path|Not null|
+|country_name|string|varchr(64)|The name of the country|Not null| 
+|town_name|string|varchr(64)|The name of the town|Not null| 
 
-**User** 
+**Person** 
 
 Represents user, containing necessary credentials.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** |
