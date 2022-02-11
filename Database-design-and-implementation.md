@@ -148,8 +148,7 @@ Represents user, containing necessary credentials.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+| Ch 2 | Miko | 6.5 h | 
+| Ch 2 | Santeri | 6.5 h | 
+| Ch 2 | Juho | 6.5 h | 
 |||| 
