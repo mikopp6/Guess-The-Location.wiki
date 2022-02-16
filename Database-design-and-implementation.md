@@ -110,6 +110,9 @@ Represents user, containing necessary credentials.
 
 ---
 
+<img src="uploads/db_model.png"></img>
+
+
 ## Database implementation
 <details>
 <summary>
