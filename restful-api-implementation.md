@@ -54,10 +54,15 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|  Resource name       | Resource url      | Resource description 			| Supported Methods    	 | Implemented |
+|:--------------------:|:-----------------:|:--------------------:			|:----------------------:|:-----------:|
+|LocationCollection		 |/locations/			   |Collection of all locations |GET, POST               |             |
+|Location				       |/locations/\<id>/	 |A single location, containing image and related data						|GET, PUT, DELETE      	 |             |
+|PersonCollection      |/persons/    			 |Collection of all users(players and admins) |GET, POST               |             |
+|Person								 |/persons/\<id>/		 |A single user data                      			|GET, PUT, DELETE        |             |
+|GameCollection  			 |/games/            |Collection of all played games|GET, POST               |             |
+|Game            			 |/games/\<id>/      |A single played game                      			|GET, PUT, DELETE			 	 |             |
+|Statistics            |/statistics/       |Contains different statistic summaries of games|GET             			   |             |
 
 ---
 
