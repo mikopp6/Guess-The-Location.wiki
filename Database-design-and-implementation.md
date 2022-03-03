@@ -81,8 +81,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 **PlayedGame**
 
 Represents a single played game that user want to submit.  
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics**|**Links** | 
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:-----------------: |
 |id|serial int|1 to 2147483647|Unique game identifier|Unique (Primary key)|
 |player_name|string|chr(3)|Player name|Not null|
 |score|integer|0 to 2147483647|The score of the game|Not null|
@@ -92,18 +92,20 @@ Represents a single played game that user want to submit.
 **Location**
 
 Represents location saved by adminstrators.
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | 
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** |**Links** | 
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:-----------------: |
 |id|serial int|1 to 2147483647|Unique location identifie (Primary key)|Unique|
 |image_path|string|varchr(64)|Image path|Not null|
 |country_name|string|varchr(64)|The name of the country|Not null| 
-|town_name|string|varchr(64)|The name of the town|Not null| 
+|town_name|string|varchr(64)|The name of the town|Not null|
+|person_id|serial int|1 to 2147483647|Id of the user who added the location|Not null|Person.id, ONDELETE set null|
+
 
 **Person** 
 
 Represents user, containing necessary credentials.
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** |
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** |**Links** | 
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:-----------------: |
 |id|serial int|1 to 2147483647|Unique user id (Primary key)|Unique|
 |email|string|varchr(64)|Email of the user|Not null|
 |password|string|varchr(64)|Username password (SHA-256)|Not null|
