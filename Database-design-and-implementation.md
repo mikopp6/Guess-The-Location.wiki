@@ -98,7 +98,7 @@ Represents location saved by adminstrators.
 |image_path|string|varchr(64)|Image path|Not null|
 |country_name|string|varchr(64)|The name of the country|Not null| 
 |town_name|string|varchr(64)|The name of the town|Not null|
-|person_id|serial int|1 to 2147483647|Id of the user who added the location|Not null|Person.id, ONDELETE set null|
+|person_id|serial int|1 to 2147483647|Id of the user who added the location||Person.id, ONDELETE set null|
 
 
 **Person** 
