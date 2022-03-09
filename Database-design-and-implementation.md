@@ -94,8 +94,8 @@ Represents a single played game that user want to submit.
 Represents location saved by adminstrators.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** |**Links** | 
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:-----------------: |
-|id|serial int|1 to 2147483647|Unique location identifie (Primary key)|Unique|
-|image_path|string|varchr(64)|Image path|Not null|
+|id|serial int|1 to 2147483647|Unique location identifier (Primary key)|Unique|
+|image_path|string|varchr(64)|Image path|Unique, Not null|
 |country_name|string|varchr(64)|The name of the country|Not null| 
 |town_name|string|varchr(64)|The name of the town|Not null|
 |person_id|serial int|1 to 2147483647|Id of the user who added the location||Person.id, ONDELETE set null|
@@ -107,7 +107,7 @@ Represents user, containing necessary credentials.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** |**Links** | 
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:-----------------: |
 |id|serial int|1 to 2147483647|Unique user id (Primary key)|Unique|
-|email|string|varchr(64)|Email of the user|Not null|
+|email|string|varchr(64)|Email of the user|Unique, Not null|
 |password|string|varchr(64)|Username password (SHA-256)|Not null|
 
 ---
