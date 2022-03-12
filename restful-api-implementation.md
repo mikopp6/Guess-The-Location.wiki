@@ -56,13 +56,13 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url      | Resource description 			| Supported Methods    	 | Implemented |
 |:--------------------:|:-----------------:|:--------------------:			|:----------------------:|:-----------:|
-|LocationCollection		 |/locations/			   |Collection of all locations |GET, POST               |             |
-|Location				       |/locations/\<id>/	 |A single location, containing image and related data						|GET, PUT, DELETE      	 |             |
-|PersonCollection      |/persons/    			 |Collection of all users(players and admins) |GET, POST               |             |
-|Person								 |/persons/\<id>/		 |A single user data                      			|GET, PUT, DELETE        |             |
+|LocationCollection		 |/locations/			   |Collection of all locations |GET, POST               |Yes|
+|Location				       |/locations/\<id>/	 |A single location, containing image and related data						|GET, PUT, DELETE      	 |Yes|
+|PersonCollection      |/persons/    			 |Collection of all users(players and admins) |GET, POST               |Yes|
+|Person								 |/persons/\<id>/		 |A single user data                      			|GET, PUT, DELETE        |Yes|
 |GameCollection  			 |/games/            |Collection of all played games|GET, POST               |             |
-|Game            			 |/games/\<id>/      |A single played game                      			|GET, PUT, DELETE			 	 |             |
-|Statistics            |/statistics/       |Contains different statistic summaries of games|GET             			   |             |
+|Game            			 |/games/\<id>/      |A single played game                      			|GET, PUT, DELETE			 	 |Yes|
+|Statistics            |/statistics/       |Contains different statistic summaries of games|GET             			   |Yes|
 
 ---
 
