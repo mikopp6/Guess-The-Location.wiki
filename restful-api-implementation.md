@@ -257,8 +257,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+| DL3 | Miko | 29 h | 
+| DL3 | Santeri | 15 h |  
 |||| 
 |||| 
 
