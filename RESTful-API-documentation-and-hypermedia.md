@@ -54,7 +54,7 @@ You can get a maximum of 15 points after completing this section. More detailed 
 <bloquote>
 Include a state diagram of your application, in which each resource is a state. Describe also the state transitions. To build this diagram you should reuse the diagram created in DL1. You can use online tools such as <a href="https://www.draw.io/">draw.io or <a href="https://www.lucidchart.com/">lucidchart</a> to create the diagrams. You have an example in the following image
 
-<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
+
 
 </bloquote>
 
@@ -62,11 +62,10 @@ Include a state diagram of your application, in which each resource is a state. 
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
-
+<img src="uploads/state_diagram.png"></img>
 ---
 
-## API design
+## API documentation
 
 <details>
 <summary>
@@ -97,7 +96,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <strong>Put the link to your API documentation here</strong>
+<strong>/apidocs/</strong>
 
 
 ---
@@ -124,7 +123,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+| DL4 | Miko |  11.5 h | 
+| DL4 | Santeri | 25.5 h |  
 |||| 
 |||| 
