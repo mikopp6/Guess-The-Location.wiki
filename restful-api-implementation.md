@@ -153,8 +153,17 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 </details>
 
 ---
+Addressability is achieved by offering everything as resources with clear and predictable addresses:
+|Resource name|Resource url|Resource description|
+|:--------------------:|:-----------------:|:--------------------:
+|LocationCollection|/locations/|Collection of all locations|
+|Location|/locations/\<id>/|A single location, containing image and related data|
+|PersonCollection|/persons/|Collection of all users|
+|Person|/persons/\<id>/|A single user data|
+|GameCollection|/games/|Collection of all played games|
+|Game	|/games/\<id>/|A single played game|
+|Statistics|/statistics/|Collection of all played games by highest score|
 
-Addressability is achieved in the GTL-api by simplifying the 3(6) main resources, which have predictably working methods. 
 Query parameters are not implemented at all.
 
 Uniform interface in GTL-api is simple, all 3 main resources have been split into intividual resource items and their collections.
