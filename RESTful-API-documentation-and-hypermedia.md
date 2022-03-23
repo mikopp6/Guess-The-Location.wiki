@@ -96,7 +96,7 @@ For all resources you must cover:
 ---
 
 
-<strong>/apidocs/</strong>
+<strong>https://gtl-prod.herokuapp.com/apidocs/</strong>
 
 
 ---
@@ -123,7 +123,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| DL4 | Miko |  11.5 h | 
-| DL4 | Santeri | 25.5 h |  
+| DL4 | Miko |  16 h | 
+| DL4 | Santeri | 30 h |  
 |||| 
 |||| 
