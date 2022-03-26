@@ -87,7 +87,7 @@ Represents a single played game that user want to submit.
 |playerName|string|chr(3)|Player name|Not null|
 |score|integer|0 to 2147483647|The score of the game|Not null|
 |timeStamp|timestamp||Both date and time (no time zone)|Not null| 
-|gameType|small int|0 to +32767|The type of the game. (for future use)|| 
+|gameType|small int|0 to +32767|The type of the game.|Not null| 
 
 **Location**
 
