@@ -54,10 +54,15 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|  Resource name       | Resource url      | Resource description 			| Supported Methods    	 | Implemented |
+|:--------------------:|:-----------------:|:--------------------:			|:----------------------:|:-----------:|
+|LocationCollection|/locations/|Collection of all locations |GET, POST|Yes|
+|Location|/locations/\<id>/|A single location, containing image and related data|GET, PUT, DELETE|Yes|
+|PersonCollection|/persons/|Collection of all users(players and admins) |GET, POST|Yes|
+|Person|/persons/\<id>/|A single user data|GET, PUT, DELETE  |Yes|
+|GameCollection|/games/|Collection of all played games|GET, POST|Yes|
+|Game	|/games/\<id>/|A single played game|GET, PUT, DELETE|Yes|
+|Statistics|/statistics/ |Contains different statistic summaries of games|GET |Yes|
 
 ---
 
@@ -148,8 +153,25 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 </details>
 
 ---
+Addressability is achieved by offering everything as resources with clear and predictable addresses:
+|Resource name|Resource url|Resource description|
+|:--------------------:|:-----------------:|:--------------------:
+|LocationCollection|/locations/|Collection of all locations|
+|Location|/locations/\<id>/|A single location, containing image and related data|
+|PersonCollection|/persons/|Collection of all users|
+|Person|/persons/\<id>/|A single user data|
+|GameCollection|/games/|Collection of all played games|
+|Game	|/games/\<id>/|A single played game|
+|Statistics|/statistics/|Collection of all played games by highest score|
 
-:pencil2: *Write your text here*
+Query parameters are not implemented at all.
+
+Uniform interface in GTL-api is simple, all 3 main resources have been split into intividual resource items and their collections.
+Every collection have methods GET and POST, which enable retrieving the whole collection and posting new items to the collection. 
+Each item then has the methods GET, PUT and DELETE, which allow retrieving single items, updating items and deleting items.
+
+Statelessness is achieved in GTL-api by not having client state stored in the api. 
+In the current implementation, everything related to game state is summed up in the client, and the api is only used as a aggregator of data.
 
 ---
 
@@ -178,7 +200,9 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+Simply put, all 3 resource-things have their own converter, which work in the same way. When a single resource-item is retrieved from the api, the id is retrieved from the address and converted to find the item from the api.
+
+When creating a new item, the resource-items id is used to create an address for the resource-item.
 
 ---
 
@@ -195,7 +219,13 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+All three models have their own json-schema used for validation in POST and PUT methods.
+
+PlayedGame has two required fields, player-name and score, as these two are necessary to convey a played game. An optional argument, timestamp is validated using a regex pattern.
+
+Location has three required fields, image_path, country_name and town_name. The image_path is necessary in all locations so that the client can actually show the image, and the two names are both necessary from a gameplay perspective.
+
+Person has two required fields, email and password. These two are required in order to construct a valid/working way for persons to identify themselves.
 
 ---
 
@@ -236,8 +266,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+| DL3 | Miko | 29 h | 
+| DL3 | Santeri | 15 h |  
 |||| 
 |||| 
 

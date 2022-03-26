@@ -81,34 +81,39 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 **PlayedGame**
 
 Represents a single played game that user want to submit.  
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics**|**Links** | 
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:-----------------: |
 |id|serial int|1 to 2147483647|Unique game identifier|Unique (Primary key)|
-|playerName|string|chr(3)|Player name|Not null|
+|player_name|string|chr(3)|Player name|Not null|
 |score|integer|0 to 2147483647|The score of the game|Not null|
-|timeStamp|timestamp||Both date and time (no time zone)|Not null| 
-|gameType|small int|0 to +32767|The type of the game.|Not null| 
+|timestamp|timestamp||Both date and time (no time zone)|Not null| 
+|game_type|small int|0 to +32767|The type of the game. (for future use)|| 
 
 **Location**
 
 Represents location saved by adminstrators.
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | 
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |
-|id|serial int|1 to 2147483647|Unique location identifie (Primary key)|Unique|
-|imagePath|string|varchr(64)|Image path|Not null|
-|countryName|string|varchr(64)|The name of the country|Not null| 
-|townName|string|varchr(64)|The name of the town|Not null| 
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** |**Links** | 
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:-----------------: |
+|id|serial int|1 to 2147483647|Unique location identifier (Primary key)|Unique|
+|image_path|string|varchr(64)|Image path|Unique, Not null|
+|country_name|string|varchr(64)|The name of the country|Not null| 
+|town_name|string|varchr(64)|The name of the town|Not null|
+|person_id|serial int|1 to 2147483647|Id of the user who added the location||Person.id, ONDELETE set null|
 
-**User** 
+
+**Person** 
 
 Represents user, containing necessary credentials.
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** |
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** |**Links** | 
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:-----------------: |
 |id|serial int|1 to 2147483647|Unique user id (Primary key)|Unique|
-|email|string|varchr(64)|Email of the user|Not null|
+|email|string|varchr(64)|Email of the user|Unique, Not null|
 |password|string|varchr(64)|Username password (SHA-256)|Not null|
 
 ---
+
+<img src="uploads/db_model.png"></img>
+
 
 ## Database implementation
 <details>
@@ -148,8 +153,7 @@ Represents user, containing necessary credentials.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+| Ch 2 | Miko | 6.5 h | 
+| Ch 2 | Santeri | 6.5 h | 
+| Ch 2 | Juho | 6.5 h | 
 |||| 
