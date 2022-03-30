@@ -115,15 +115,28 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <strong>Write your description here</strong>
+Our chosen mediatype is Mason, because it was the one used in the course material. 
 
+Our custom link relations are: 
+
+- persons-all
+- locations-all
+- games-all, these three were used because there was no standard relation for navigating from one resource collection to another
+
+- add-person
+- add-location
+- add-game, these three were used because there was no standard relation for adding a specific item
+
+- location-item, this was used because there was no opposite for author
+
+Connectedness is achieved in the way of having a path from every resource to every other resource, i.e., nothing is left stranded. This can be visualized in the state diagram above.
 
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| DL4 | Miko |  16 h | 
-| DL4 | Santeri | 30 h |  
+| DL4 | Miko |  19 h | 
+| DL4 | Santeri | 33 h |  
 |||| 
 |||| 
