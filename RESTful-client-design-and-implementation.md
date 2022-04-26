@@ -90,9 +90,9 @@ Provide a use case diagram of your application. For each case, specify which is 
 </details>
 
 ---
+<img src="uploads/client_use_case.png"></img>
 
 
-:pencil2: *Write here your text*
 
 ---
 
@@ -112,8 +112,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
-
-:pencil2: *Add your diagrams here*
+<a href="https://www.figma.com/file/9ATyIqPmKMnA8umvhQQYsm/GTL-proto?node-id=0%3A1">Figma GUI diagram</a>
 
 ---
 
@@ -133,7 +132,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+Check previous figma link with prototype option on to see screen workflow.
 
 ## Client implementation
 
