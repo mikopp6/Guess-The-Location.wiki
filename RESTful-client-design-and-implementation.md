@@ -57,6 +57,24 @@ You must provide a description of the application. You must clarify which are th
 
 ---
 
+
+The purpose of the client application is to provide a GUI for the user to play GTL.
+This client application allows users to play a game of GTL and check highscores. 
+For admin-users the client provides additional tools that allow adding, modifying and deleting locations, also modifying and deleting scores.
+
+The client currently uses the following resources:
+|Resource name|Resource url|Using Methods|
+|:--------------------:|:-----------------:|:----------------------:|
+|LocationCollection|/locations/|GET|
+|Location|/locations/\<id>/|PUT, DELETE|
+|PersonCollection|/persons/|GET|
+|Person|/persons/\<id>/||
+|GameCollection|/games/|GET|
+|Game|/games/\<id>/|PUT, DELETE|
+|Statistics|/statistics/|GET|
+
+---
+
 ### Functional requirements
 
 <details>
