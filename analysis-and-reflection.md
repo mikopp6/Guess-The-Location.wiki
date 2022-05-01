@@ -74,10 +74,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+Our client has a lot of options for improving it. We could add support for some sort of map-api, like in our inspiration GeoGuesser, or we could add new game modes and other options that add variety. This would mean backend changes too. Maybe also adding stuff like user accounts, which is a thing that is already half-ready in our backend.
 
+For the client, we could write tests to improve both the quality and security of the application. It would also help future development of the client, as tests could be written alongside new application features.
 
-:pencil2: *Write here your text*
-
+One thing that was clearly left unused in our client, was the hypermedia portion. Since our backend already has full hypermedia functionality (alongside clear documentation), it would make sense for the client to advantage of it.
 
 
 ## Lessons learnt
@@ -113,11 +114,11 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+We could have planned the client better from the start, like maybe even creating some  prototypes/logic flows as the first step. This would have made the db/backend parts easier.
 
+If the course/course grading would have allowed for it, we wouldn't have had made the hypermedia stuff for the backend. In our mind, it doesn't really fit in our project.
 
-:pencil2: *Write here your text*
-
-
+In the end, this course took a lot of time, so maybe better time management or something would have been in order.
 
 ## Comments about the project
 
@@ -154,8 +155,11 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+The easiest part was the client implementation, since we were both familiar with React and GUI-stuff. Adding documentation was simple, but it was laborous.
 
+Some of the exercises were hard, but in the end they helped a lot in the backend  implementation. Some of the hypermedia stuff was hard in the beginning since the concept was foreign to us.
+
+In the end, time-management was the hardest part of our project. This was maybe because we originally planned the project for three people, but only two were remaining for the actual implementation.
 
 
 ## Comments about the course
@@ -192,8 +196,10 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
-
+Some material seemed rushed and/or unfinished.
+Timings with the exercises and project returns felt off in some cases.
+The workload should scale with project group size. 
+The hypermedia portion could be replaced with something else, maybe client stuff or API-testing.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
